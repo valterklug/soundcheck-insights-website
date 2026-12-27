@@ -93,9 +93,9 @@ export default function ForAgencies() {
         <div style={{maxWidth:1200,margin:"0 auto"}}>
           <FadeIn><span className="sc-label">{t('forAgencies.operatorLabel')}</span>
           <h2 style={{fontFamily:"IBM Plex Sans,sans-serif",fontSize:"clamp(1.5rem,3vw,2.2rem)",fontWeight:300,letterSpacing:"-.015em",marginBottom:48,lineHeight:1.1}}>{t('forAgencies.operatorTitle')}</h2></FadeIn>
-          <StaggerContainer style={{display:"grid",gridTemplateColumns:"repeat(3,1fr)",gap:2}} className="offer-grid">
-            {operatorItems.map(item=>(
-              <StaggerItem key={item.title}>
+          <StaggerContainer style={{display:"grid",gridTemplateColumns:"repeat(6,1fr)",gap:2}} className="offer-grid">
+            {operatorItems.map((item,i)=>(
+              <StaggerItem key={item.title} className={i<3?"offer-third":"offer-half"}>
                 <div style={{background:"rgba(255,255,255,0.03)",border:"1px solid rgba(255,255,255,0.06)",borderTop:"3px solid var(--teal)",padding:"32px 28px",height:"100%"}}>
                   <div style={{fontSize:22,marginBottom:16}}>{item.icon}</div>
                   <div style={{fontFamily:"IBM Plex Sans,sans-serif",fontSize:15,fontWeight:500,color:"#fff",marginBottom:10}}>{item.title}</div>
@@ -105,7 +105,7 @@ export default function ForAgencies() {
             ))}
           </StaggerContainer>
         </div>
-        <style>{"@media(max-width:900px){.offer-grid{grid-template-columns:1fr!important}.section-pad{padding:60px 24px!important}.econ-grid{grid-template-columns:1.6fr 1fr 1fr 1fr!important;font-size:0.85em}}"}</style>
+        <style>{".offer-third{grid-column:span 2}.offer-half{grid-column:span 3}@media(max-width:900px){.offer-third,.offer-half{grid-column:auto}.offer-grid{grid-template-columns:1fr!important}.section-pad{padding:60px 24px!important}.econ-grid{grid-template-columns:1.6fr 1fr 1fr 1fr!important;font-size:0.85em}}"}</style>
       </section>
 
       <section style={{background:"var(--navy)",padding:"80px 60px",borderTop:"1px solid rgba(0,196,212,0.12)"}} className="section-pad">

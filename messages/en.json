@@ -126,8 +126,8 @@
         "num": "06",
         "for": "Ongoing Intelligence",
         "name": "Living Intelligence",
-        "desc": "Monthly refreshes on market, competitive, and regulatory changes. Your research stays current without starting over.",
-        "delivery": "Monthly, 3-month minimum",
+        "desc": "A quarterly review of a finished GoGlobal or Scale report: what was carried out, what changed in the market, and a recalculated score.",
+        "delivery": "Once a quarter",
         "link": "/living-intelligence"
       }
     ],
@@ -168,14 +168,14 @@
       {
         "num": "05",
         "name": "Scale Assessment",
-        "desc": "Scale diagnostic, market opportunity map, competitive position analysis, 24-month phased plan, and an AI-augmented intelligence layer.",
+        "desc": "Scale diagnostic, market opportunity map, competitive position analysis, and a 24-month phased plan.",
         "price": "",
         "link": "/scale-assessment"
       },
       {
         "num": "06",
         "name": "Living Intelligence",
-        "desc": "Monthly market, competitive, and regulatory updates on any completed engagement. Your research stays current without starting over.",
+        "desc": "A quarterly review of any finished GoGlobal or Scale report. It checks the market again and recalculates the score from what changed.",
         "price": "",
         "link": "/living-intelligence"
       }
@@ -420,7 +420,7 @@
       {
         "level": "04",
         "name": "Embed",
-        "desc": "Use the platform as working input inside a longer consulting engagement. Reports plus Living Intelligence monthly updates as part of your retainer."
+        "desc": "Use the platform as working input inside a longer consulting engagement. Reports, plus a Living Intelligence review each quarter, as part of your retainer."
       },
       {
         "level": "05",
@@ -450,17 +450,12 @@
       {
         "icon": "📐",
         "title": "Presentation Deck",
-        "desc": "Alongside the full report, every project can produce a presentation deck structured for your client briefing."
+        "desc": "Alongside the full report, Market Research, GoGlobal and Scale can each produce a presentation deck structured for your client briefing."
       },
       {
         "icon": "🧠",
         "title": "Onboarding, Your Way",
         "desc": "The Soundcheck Academy and a short video beside every feature are free on every plan. Prefer a guide? Personal onboarding with Valter is optional: three 60-minute calls through your first live project."
-      },
-      {
-        "icon": "📬",
-        "title": "Monthly Intelligence Briefing",
-        "desc": "Partner-only market intelligence updates: category shifts, methodology improvements, and research signals."
       }
     ],
     "whiteLabelLabel": "White-Label Products",
@@ -489,7 +484,7 @@
         "num": "03",
         "name": "Scale Assessment",
         "audience": "Established Brands · Strategic Intelligence",
-        "desc": "Scale Diagnostic, operational readiness, competitive position, phased 24-month plan with go/no-go gates, and 90-day intelligence layer.",
+        "desc": "Scale Diagnostic, operational readiness, competitive position, and a phased 24-month plan with go/no-go gates.",
         "delivery": "Usually delivered in 2 weeks (incl. Market Research)",
         "price": "Suggested client price: +$2,000",
         "link": "/scale-assessment"
@@ -516,9 +511,9 @@
         "num": "06",
         "name": "Living Intelligence",
         "audience": "Ongoing Engagements",
-        "desc": "Recurring monthly refreshes on the market, regulatory, and competitive picture. A 'what changed' brief and the ability to ask questions against the project's evidence base.",
-        "delivery": "Monthly, 3-month minimum per engagement",
-        "price": "Suggested client price: $1,000 per month",
+        "desc": "A quarterly review of a finished GoGlobal or Scale report. It reads what your client carried out from the plan, checks the market again and recalculates the score.",
+        "delivery": "Once a quarter: one review, or a year of four",
+        "price": "Suggested client price: $1,000 per review",
         "link": "/living-intelligence"
       }
     ],
@@ -591,7 +586,7 @@
         "Multiple user seats across departments",
         "Annual volume with predictable cost",
         "Custom configuration and integration support",
-        "Living Intelligence subscriptions for ongoing monitoring",
+        "Living Intelligence quarterly reviews, as set in your contract",
         "Priority support and a named account manager"
       ],
       "bestFor": "Best for organizations running multiple research projects per quarter, or teams that need always-on competitive and market intelligence.",
@@ -641,7 +636,7 @@
         "icon": "🔄",
         "name": "Living Intelligence",
         "question": "What changed in our market since we looked?",
-        "desc": "Monthly updates to your research base. Tracks competitors, regulatory shifts, and market changes so your intelligence stays current."
+        "desc": "A quarterly review of your GoGlobal or Scale report. It shows what was carried out, what changed in the market and how the score moved."
       }
     ],
     "formLabel": "Brief Your Project",
@@ -743,7 +738,7 @@
         "for": "Established Brands & Agencies · Strategic Intelligence",
         "name": "Scale Assessment",
         "tagline": "Growth is what they sold you. Scale is what you actually need.",
-        "desc": "For established brands at strategic inflection points. SRS Score, operational readiness, competitive position analysis, and a phased 24-month plan with go/no-go gates. Includes a 90-day AI-augmented intelligence layer.",
+        "desc": "For established brands at strategic inflection points. SRS Score, operational readiness, competitive position analysis, and a phased 24-month plan with go/no-go gates.",
         "price": "Builds on Market Research",
         "clientPrice": "Consultants set their own client pricing",
         "delivery": "Usually delivered in 2 weeks · Includes Market Research",
@@ -754,7 +749,6 @@
           "Competitive Position Analysis — defensibility assessment + pricing architecture",
           "Operational Readiness Assessment — team, tech, and supply chain scoring",
           "Phased Scale Plan — 24-month sequenced plan with go/no-go gates",
-          "AI-Augmented Intelligence Layer — 90 days of market monitoring included",
           "Risk Frame — 6–8 risks scored by probability × impact",
           "Requires completed Market Research as evidence base"
         ],
@@ -1788,7 +1782,7 @@
         "desc": "Your client is asking about scaling. You need a research-grade deliverable that goes beyond growth tactics. White-label version ships ready for your client's leadership team."
       }
     ],
-    "insideLabel": "7 sections. Every claim sourced.",
+    "insideLabel": "6 sections. Every claim sourced.",
     "insideTitle": "What the assessment delivers.",
     "insideSub": "Each section answers a specific strategic question. The report is designed to be read top-to-bottom or used section-by-section as leadership needs specific answers.",
     "sections": [
@@ -1844,16 +1838,6 @@
       },
       {
         "num": "6",
-        "title": "AI-Augmented Intelligence Layer",
-        "sub": "90 days of market monitoring included.",
-        "items": [
-          "Real-time market signals and social listening synthesis.",
-          "Competitor monitoring and movement alerts.",
-          "Category trend tracking calibrated to your specific segment."
-        ]
-      },
-      {
-        "num": "7",
         "title": "Risk Frame",
         "sub": "What could break the brand at scale.",
         "items": [
@@ -1868,7 +1852,7 @@
     "deliverables": [
       {
         "title": "Strategic Intelligence Report",
-        "desc": "Full report covering all 7 sections. Professional branded PDF, white-labeled under your brand. Every claim sourced.",
+        "desc": "Full report covering all 6 sections. Professional branded PDF, white-labeled under your brand. Every claim sourced.",
         "items": [
           "SRS Score with confidence band and verdict",
           "24-month phased plan with milestones and decision gates",
@@ -1928,8 +1912,8 @@
         "a": "Yes. The report ships ready for white-label delivery under your brand. Your client never sees Soundcheck unless you want them to. This is the default for agencies and consultancies."
       },
       {
-        "q": "What does the AI-Augmented Intelligence Layer include?",
-        "a": "90 days of automated market monitoring after report delivery: competitor movements, category signals, social listening synthesis, and pricing shifts relevant to your segment. Delivered as a monthly digest plus real-time alerts for material changes."
+        "q": "Can we keep the assessment current?",
+        "a": "Yes, with Living Intelligence, which is bought separately. Once a quarter, a review reads what you carried out from the plan, checks the market again and recalculates the score from what changed."
       },
       {
         "q": "What sources do you use?",
@@ -2261,7 +2245,7 @@
       {
         "level": "04",
         "name": "Embed",
-        "desc": "Integrate Soundcheck research as a defined stage in your program curriculum. Reports plus monthly updates as ongoing member input.",
+        "desc": "Integrate Soundcheck research as a defined stage in your program curriculum. Reports, plus quarterly reviews of GoGlobal and Scale reports, as ongoing member input.",
         "fit": "Accelerators and trade programs with multi-month curricula"
       },
       {
@@ -2438,92 +2422,92 @@
     "footer": "The point isn't being faster or cheaper. It's being the only option that delivers all three:"
   },
   "livingIntelligence": {
-    "heroLabel": "Monthly Add-On",
+    "heroLabel": "Quarterly Review",
     "heroTitle": "Your research doesn't expire.",
-    "heroSub": "Living Intelligence keeps your market picture current with monthly updates on what changed and what it means.",
+    "heroSub": "Living Intelligence is a quarterly review of a finished GoGlobal or Scale report. It reads what was carried out from the plan, checks the market again and recalculates the score.",
     "cta": "Talk to Us",
     "stepsLabel": "How It Works",
     "stepsTitle": "Three steps to keep your intelligence current.",
     "steps": [
       {
         "num": "1",
-        "title": "Complete an engagement",
-        "desc": "Living Intelligence builds on a completed Soundcheck research engagement. Your evidence base, buyer personas, and competitive landscape become the foundation."
+        "title": "Start from a finished report",
+        "desc": "Living Intelligence works on a finished GoGlobal or Scale report. The starting point is the score and the plan in that report, or in the last review if there was one."
       },
       {
         "num": "2",
-        "title": "Subscribe to monthly refreshes",
-        "desc": "Each month, we search for what's new across your market, competitors, and regulatory environment, then write up what changed and what it means for your strategy."
+        "title": "Tell us what happened",
+        "desc": "Each quarter, share what was carried out from the plan, what changed and what the results were. Meeting notes work, and so does a short online check-in."
       },
       {
         "num": "3",
-        "title": "Ask questions against your evidence",
-        "desc": "Your project's evidence base stays live. Ask questions, request comparisons, or drill into changes. The answers are grounded in verified research, not general knowledge."
+        "title": "See what moved, and why",
+        "desc": "We check the market again and recalculate the score from what changed. Once shared, the review appears in the report's dashboard, with a Word document to download."
       }
     ],
     "whatYouGetLabel": "What You Get",
-    "whatYouGetTitle": "Monthly deliverables that keep you current.",
+    "whatYouGetTitle": "A review each quarter, built on your report.",
     "whatYouGet": [
       {
-        "title": "Monthly \"what changed\" brief",
-        "desc": "A structured update covering new market developments, competitor moves, and regulatory shifts since your last report. Written for decision-makers, not data dumps."
+        "title": "An updated score",
+        "desc": "The score is recalculated from what changed, with the reason for every move. If nothing new moved it, the review says so."
       },
       {
-        "title": "Competitive and regulatory monitoring",
-        "desc": "We track the competitive landscape and regulatory environment defined in your original engagement and flag anything that materially changes the picture."
+        "title": "Where the plan stands",
+        "desc": "What is done, in progress, not started or dropped. What worked and what didn't."
       },
       {
-        "title": "Questions against your evidence base",
-        "desc": "Your original research plus every monthly update forms a growing evidence base. Ask questions and get answers grounded in your verified data, not generic AI output."
+        "title": "The market this quarter",
+        "desc": "A new market check shows what changed since the report or the last review, and whether something your plan said to watch has happened."
       },
       {
-        "title": "Updated market picture without starting over",
-        "desc": "No need to commission a new engagement every time the market shifts. Living Intelligence extends the life of your original investment."
+        "title": "Focus for the next quarter",
+        "desc": "The priorities for the next 90 days, each tied to your plan. The dashboard's assistant can answer questions about the report and the reviews shared there."
       }
     ],
     "fitLabel": "Who This Is For",
-    "fitTitle": "Brands and agencies that need ongoing intelligence.",
+    "fitTitle": "For brands and agencies with a plan in motion.",
     "forBrands": {
       "label": "For Brands",
       "title": "Markets move. Your research should too.",
-      "desc": "You invested in decision-grade research. Living Intelligence makes sure it stays current as your market, competitors, and regulatory landscape evolve.",
+      "desc": "You invested in a decision and a plan. Each quarter, Living Intelligence shows whether the plan is working and what changed in the market.",
       "items": [
-        "You completed a Market Research, GoGlobal, or Scale engagement",
-        "Your market or competitive landscape changes frequently",
+        "You have a finished GoGlobal or Scale report",
+        "You are carrying out its plan and want to know if it is working",
         "You need to brief leadership on what's new without commissioning fresh research",
-        "You want a running evidence base you can query at any time"
+        "You want to know what to focus on next"
       ]
     },
     "forAgencies": {
       "label": "For Agencies & Consultants",
       "title": "Turn one-off projects into ongoing relationships.",
-      "desc": "Living Intelligence gives you a reason to stay engaged after delivery. Monthly updates keep your clients informed and keep your advisory relationship active.",
+      "desc": "Living Intelligence gives you a reason to stay engaged after delivery. Each quarter, a review under your brand shows your client what moved and what to do next.",
       "items": [
         "You want recurring revenue from completed engagements",
         "Your clients ask for updates but don't want to re-commission a full project",
-        "You need a low-effort way to keep client relationships warm",
-        "You want to add a monitoring layer to your advisory offering"
+        "You want a reason to meet each client every quarter",
+        "You want to show whether the plan you recommended is working"
       ]
     },
     "honestyLabel": "What to Expect",
     "honestyTitle": "What Living Intelligence is and what it isn't.",
     "honestyIsTitle": "What it is",
     "honestyIs": [
-      "Monthly refresh searches that find what's new in your market",
-      "A written brief explaining what changed and what it means",
-      "Ongoing competitive and regulatory monitoring tied to your engagement",
-      "A queryable evidence base that grows with every update",
+      "A review of a finished GoGlobal or Scale report, once a quarter",
+      "A score recalculated from what changed, with the reasons written out",
+      "A second AI that checks each proposed change to the score",
+      "A new market check, tied to your report and its plan",
       "A way to extend the life of your original research investment"
     ],
-    "honestyIsNotTitle": "What it isn't (yet)",
+    "honestyIsNotTitle": "What it isn't",
     "honestyIsNot": [
-      "It does not automatically re-score the original analysis when new data arrives (that's on our roadmap)",
-      "It does not revise earlier reports in place -- updates are additive",
-      "It is not a real-time alerting system -- updates are delivered monthly",
+      "It does not change the original report. Each review is added beside it",
+      "It is not constant monitoring or an alert system. There is one review a quarter, and it starts when you ask for it",
+      "It does not work on a Market Research alone, which has no score to review",
       "It does not replace a new engagement when the strategic question fundamentally changes"
     ],
     "ctaTitle": "The research doesn't have to be a one-off.",
-    "ctaSub": "Talk to us about keeping your intelligence current with Living Intelligence."
+    "ctaSub": "Talk to us about a quarterly review of your report."
   },
   "sampleCta": {
     "label": "SEE IT IN ACTION",
@@ -2544,7 +2528,7 @@
         "fit": "For projects here and there.",
         "items": [
           "One project: one client brand, up to two elements",
-          "Pay when you open it, nothing in between",
+          "Invoiced after the month ends, no monthly commitment",
           "Extra element: $490",
           "Every product, white-label on everything"
         ],
@@ -2559,7 +2543,7 @@
         "items": [
           "2 projects a month, up to two elements each",
           "Extra projects $990 each",
-          "Living Intelligence on 1 project included",
+          "Living Intelligence included: a year of quarterly reviews on 1 project",
           "4 seats",
           "Three-month minimum, then cancel at the end of any month",
           "Annual option: pay 11 months, the 12th is free"
@@ -2631,8 +2615,8 @@
       },
       {
         "name": "Living Intelligence",
-        "price": "$190 / month",
-        "desc": "Monthly updates on a delivered project. Per project, three-month minimum."
+        "price": "$390 / review",
+        "desc": "A quarterly review of a finished GoGlobal or Scale report. A year of four on one project is $1,190. The Subscription includes a year on one project, and its other reviews cost $297.50 each."
       },
       {
         "name": "Personal onboarding",
@@ -2671,7 +2655,7 @@
       ],
       [
         "Living Intelligence",
-        "$1,000 per month"
+        "$1,000 per review"
       ]
     ],
     "exampleTitle": "Worked example · Market Research (Standard) + GoGlobal",
@@ -2717,9 +2701,9 @@
       "Seasonal",
       "Same every month"
     ],
-    "liQ": "How many delivered projects will you keep on Living Intelligence?",
-    "liSubNone": "optional · monthly updates on a project",
-    "liSub": "projects updated monthly · {price} each a month",
+    "liQ": "How many GoGlobal or Scale projects will you keep on Living Intelligence?",
+    "liSubNone": "optional · a quarterly review of the finished report",
+    "liSub": "{count, plural, one {project} other {projects}} reviewed every quarter · {price} each a year",
     "optionsQ": "Options",
     "annualTitle": "Show annual prepay",
     "annualDesc": "Pay 11 months upfront, the 12th is free, unused projects roll over through the 12 months",
@@ -2761,7 +2745,7 @@
     "perMonthAvg": "{price} / mo avg",
     "ourPick": "Our pick",
     "recPaygHead": "Go with <em>pay as you go</em>.",
-    "recPaygBody": "At {n} projects a year, paying per project costs {gap} less than the next best option, {next}. You pay only when a client project starts, and quiet months cost nothing.",
+    "recPaygBody": "At {n} projects a year, paying per project costs {gap} less than the next best option, {next}. You pay only for the projects you open, and quiet months cost nothing.",
     "recCloseBody": "{best} would save {save} a year, under 8% of the total. That is too thin to commit to a plan: pay as you go keeps you free to slow down without paying for projects you don't run. Revisit once your volume is clearer.",
     "recSubHead": "Go with <em>the Subscription</em>.",
     "recSubAHead": "Go with <em>the Subscription, paid annually</em>.",
