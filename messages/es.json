@@ -167,8 +167,8 @@
         "num": "06",
         "for": "Inteligencia Continua",
         "name": "Living Intelligence",
-        "desc": "Actualizaciones mensuales sobre cambios en el mercado, la competencia y la regulación. Tu investigación se mantiene actualizada sin empezar de cero.",
-        "delivery": "Mensual, mínimo de 3 meses",
+        "desc": "Una revisión trimestral de un informe GoGlobal o Scale terminado: qué se llevó a cabo, qué cambió en el mercado y la puntuación recalculada.",
+        "delivery": "Una vez por trimestre",
         "link": "/living-intelligence"
       }
     ],
@@ -209,14 +209,14 @@
       {
         "num": "05",
         "name": "Scale Assessment",
-        "desc": "Diagnóstico de escala, mapa de oportunidades de mercado, análisis de posición competitiva, plan de 24 meses por fases y una capa de inteligencia aumentada por IA.",
+        "desc": "Diagnóstico de escala, mapa de oportunidades de mercado, análisis de posición competitiva y un plan de 24 meses por fases.",
         "price": "",
         "link": "/scale-assessment"
       },
       {
         "num": "06",
         "name": "Living Intelligence",
-        "desc": "Actualizaciones mensuales sobre mercado, competencia y regulación de cualquier compromiso completado. Tu investigación se mantiene actualizada sin empezar de cero.",
+        "desc": "Una revisión trimestral de cualquier informe GoGlobal o Scale terminado. Vuelve a analizar el mercado y recalcula la puntuación a partir de lo que cambió.",
         "price": "",
         "link": "/living-intelligence"
       }
@@ -446,7 +446,7 @@
       {"level": "01", "name": "Referir", "desc": "Presenta un cliente. Soundcheck vende y entrega. Tú ganas una comisión de referencia."},
       {"level": "02", "name": "Co-entregar", "desc": "Vende y entrega junto con nosotros, bajo tu marca o la nuestra. Tú eliges."},
       {"level": "03", "name": "White-label", "desc": "Genere en la plataforma, valide y edite fuera de ella, entregue bajo su marca. Usted paga un precio fijo por proyecto y conserva el resto."},
-      {"level": "04", "name": "Integrar", "desc": "Use la plataforma como insumo de trabajo dentro de un trabajo de consultoría más largo. Informes más actualizaciones mensuales de Living Intelligence como parte de su retainer."},
+      {"level": "04", "name": "Integrar", "desc": "Use la plataforma como insumo de trabajo dentro de un trabajo de consultoría más largo. Informes, más una revisión de Living Intelligence cada trimestre, como parte de su retainer."},
       {"level": "05", "name": "Enterprise", "desc": "Un contrato anual diseñado para su organización: proyectos que usa cuando los necesita, puestos de usuario para todo el equipo, onboarding y capacitación, soporte prioritario."}
     ],
     "partnershipNote": "Los niveles 1 y 2 son puntos de entrada. Los niveles 3 al 5 son donde la alianza está diseñada para funcionar.",
@@ -471,17 +471,12 @@
       {
         "icon": "📐",
         "title": "Presentación en Diapositivas",
-        "desc": "Junto con el informe completo, cada proyecto puede generar una presentación en diapositivas estructurada para la reunión con su cliente."
+        "desc": "Junto con el informe completo, Market Research, GoGlobal y Scale pueden generar cada uno una presentación en diapositivas estructurada para la reunión con su cliente."
       },
       {
         "icon": "🧠",
         "title": "Onboarding a Su Medida",
         "desc": "La Soundcheck Academy y un video corto junto a cada función son gratuitos en todos los planes. ¿Prefiere que alguien lo guíe? El onboarding personal con Valter es opcional: tres llamadas de 60 minutos a lo largo de su primer proyecto real."
-      },
-      {
-        "icon": "📬",
-        "title": "Resumen de Inteligencia Mensual",
-        "desc": "Actualizaciones de inteligencia de mercado exclusivas para socios: cambios de categoría, mejoras metodológicas y señales de investigación."
       }
     ],
     "whiteLabelLabel": "Productos White-Label",
@@ -510,7 +505,7 @@
         "num": "03",
         "name": "Scale Assessment",
         "audience": "Marcas Establecidas · Inteligencia Estratégica",
-        "desc": "Scale Diagnostic, preparación operacional, posición competitiva, plan por fases de 24 meses con puertas de go/no-go, y capa de inteligencia de 90 días.",
+        "desc": "Scale Diagnostic, preparación operacional, posición competitiva y plan por fases de 24 meses con puertas de go/no-go.",
         "delivery": "Normalmente se entrega en 2 semanas (incl. Market Research)",
         "price": "Precio sugerido al cliente: +US$2.000",
         "link": "/scale-assessment"
@@ -537,9 +532,9 @@
         "num": "06",
         "name": "Living Intelligence",
         "audience": "Compromisos Continuos",
-        "desc": "Actualizaciones mensuales recurrentes sobre el panorama de mercado, regulatorio y competitivo. Un resumen de 'qué cambió' y la capacidad de hacer preguntas contra la base de evidencia del proyecto.",
-        "delivery": "Mensual, mínimo de 3 meses por compromiso",
-        "price": "Precio sugerido al cliente: US$1.000 por mes",
+        "desc": "Una revisión trimestral de un informe GoGlobal o Scale terminado. Lee lo que su cliente llevó a cabo del plan, vuelve a analizar el mercado y recalcula la puntuación.",
+        "delivery": "Una vez por trimestre: una revisión, o un año de cuatro",
+        "price": "Precio sugerido al cliente: US$1.000 por revisión",
         "link": "/living-intelligence"
       }
     ],
@@ -611,7 +606,7 @@
         "Múltiples puestos de usuario entre departamentos",
         "Volumen anual con costo predecible",
         "Configuración personalizada y soporte de integración",
-        "Suscripciones de Living Intelligence para monitoreo continuo",
+        "Revisiones trimestrales de Living Intelligence, según su contrato",
         "Soporte prioritario y un gerente de cuenta dedicado"
       ],
       "bestFor": "Organizaciones que ejecutan múltiples proyectos de investigación por trimestre, o equipos que necesitan inteligencia competitiva y de mercado siempre activa.",
@@ -662,7 +657,7 @@
         "id": "living-intelligence",
         "name": "Living Intelligence",
         "question": "¿Qué cambió en nuestro mercado desde que miramos?",
-        "desc": "Actualizaciones mensuales sobre mercado, competencia y regulación. Su investigación se mantiene actual.",
+        "desc": "Una revisión trimestral de su informe GoGlobal o Scale. Muestra qué se llevó a cabo, qué cambió en el mercado y cómo se movió la puntuación.",
         "link": "/living-intelligence"
       }
     ],
@@ -800,7 +795,6 @@
           "Análisis de Posición Competitiva — evaluación de defensibilidad",
           "Evaluación de Preparación Operativa — equipo, tech y cadena de suministro",
           "Plan de Escala por Fases — plan secuenciado de 24 meses",
-          "Capa de Inteligencia AI — 90 días de monitoreo de mercado incluidos",
           "Marco de Riesgos — 6–8 riesgos por probabilidad × impacto"
         ],
         "link": "/scale-assessment"
@@ -1860,7 +1854,7 @@
         "desc": "Tu cliente pregunta sobre escala. Necesitas un entregable de grado de investigación que vaya más allá de tácticas de crecimiento. La versión white-label se entrega lista para el equipo de liderazgo de tu cliente."
       }
     ],
-    "insideLabel": "7 secciones. Cada afirmación documentada.",
+    "insideLabel": "6 secciones. Cada afirmación documentada.",
     "insideTitle": "Qué entrega el assessment.",
     "insideSub": "Cada sección responde una pregunta estratégica específica. El reporte está diseñado para leerse de arriba a abajo o usarse sección por sección según las necesidades específicas de liderazgo.",
     "sections": [
@@ -1916,16 +1910,6 @@
       },
       {
         "num": "6",
-        "title": "Capa de Inteligencia Augmentada con IA",
-        "sub": "90 días de monitoreo de mercado incluidos.",
-        "items": [
-          "Síntesis de señales de mercado en tiempo real y social listening.",
-          "Monitoreo de competidores y alertas de movimiento.",
-          "Seguimiento de tendencias de categoría calibrado a tu segmento específico."
-        ]
-      },
-      {
-        "num": "7",
         "title": "Marco de Riesgo",
         "sub": "Qué podría romper la marca a escala.",
         "items": [
@@ -1940,7 +1924,7 @@
     "deliverables": [
       {
         "title": "Reporte de Inteligencia Estratégica",
-        "desc": "Reporte completo cubriendo las 7 secciones. PDF profesional marcado, white-labeled bajo tu marca. Cada afirmación documentada.",
+        "desc": "Reporte completo cubriendo las 6 secciones. PDF profesional marcado, white-labeled bajo tu marca. Cada afirmación documentada.",
         "items": [
           "SRS Score con banda de confianza y veredicto",
           "Plan por fases de 24 meses con hitos y puntos de decision",
@@ -2000,8 +1984,8 @@
         "a": "Sí. El reporte se entrega listo para entrega white-label bajo tu marca. Tu cliente nunca ve Soundcheck a menos que quieras que vea. Esto es lo predeterminado para agencias y consultoría."
       },
       {
-        "q": "¿Qué incluye la Capa de Inteligencia Augmentada con IA?",
-        "a": "90 días de monitoreo de mercado automatizado después de la entrega del reporte: movimientos de competidores, señales de categoría, síntesis de social listening, y cambios de precios relevantes a tu segmento. Entregado como un digest mensual más alertas en tiempo real para cambios materiales."
+        "q": "¿Podemos mantener el assessment al día?",
+        "a": "Sí, con Living Intelligence, que se contrata aparte. Una vez por trimestre, una revisión lee lo que llevaste a cabo del plan, vuelve a analizar el mercado y recalcula la puntuación a partir de lo que cambió."
       },
       {
         "q": "¿Qué fuentes usas?",
@@ -2354,7 +2338,7 @@
       {
         "level": "04",
         "name": "Integrar",
-        "desc": "Integre la investigación de Soundcheck como una etapa definida en el currículo de su programa. Reportes más actualizaciones mensuales como insumo continuo para los miembros.",
+        "desc": "Integre la investigación de Soundcheck como una etapa definida en el currículo de su programa. Informes, más revisiones trimestrales de los informes GoGlobal y Scale, como insumo continuo para los miembros.",
         "fit": "Aceleradoras y programas gremiales con currículos de varios meses"
       },
       {
@@ -2585,92 +2569,92 @@
     "footer": "El punto no es ser más rápido o más barato. Es ser la única opción que entrega las tres cosas:"
   },
   "livingIntelligence": {
-    "heroLabel": "Complemento Mensual",
+    "heroLabel": "Revisión Trimestral",
     "heroTitle": "Tu investigación no caduca.",
-    "heroSub": "Living Intelligence mantiene tu panorama de mercado actualizado con informes mensuales sobre qué cambió y qué significa.",
+    "heroSub": "Living Intelligence es una revisión trimestral de un informe GoGlobal o Scale terminado. Lee lo que se llevó a cabo del plan, vuelve a analizar el mercado y recalcula la puntuación.",
     "cta": "Habla con Nosotros",
     "stepsLabel": "Cómo Funciona",
     "stepsTitle": "Tres pasos para mantener tu inteligencia actualizada.",
     "steps": [
       {
         "num": "1",
-        "title": "Completa un engagement",
-        "desc": "Living Intelligence se construye sobre un engagement de investigación Soundcheck completado. Tu base de evidencia, personas de compradores y panorama competitivo se convierten en la base."
+        "title": "Parte de un informe terminado",
+        "desc": "Living Intelligence trabaja sobre un informe GoGlobal o Scale terminado. El punto de partida son la puntuación y el plan de ese informe, o los de la última revisión, si ya hubo una."
       },
       {
         "num": "2",
-        "title": "Suscríbete a actualizaciones mensuales",
-        "desc": "Cada mes, buscamos novedades en tu mercado, competidores y entorno regulatorio, y luego escribimos un resumen de qué cambió y qué significa para tu estrategia."
+        "title": "Cuéntanos qué pasó",
+        "desc": "Cada trimestre, comparte qué se llevó a cabo del plan, qué cambió y cuáles fueron los resultados. Sirven las notas de una reunión o un breve cuestionario en línea."
       },
       {
         "num": "3",
-        "title": "Haz preguntas contra tu evidencia",
-        "desc": "La base de evidencia de tu proyecto permanece activa. Haz preguntas, solicita comparaciones o profundiza en los cambios. Las respuestas se basan en investigación verificada, no en conocimiento general."
+        "title": "Ve qué cambió, y por qué",
+        "desc": "Volvemos a analizar el mercado y recalculamos la puntuación a partir de lo que cambió. Una vez compartida, la revisión aparece en el panel del informe, con un documento de Word para descargar."
       }
     ],
     "whatYouGetLabel": "Qué Recibes",
-    "whatYouGetTitle": "Entregables mensuales que te mantienen al día.",
+    "whatYouGetTitle": "Una revisión cada trimestre, basada en tu informe.",
     "whatYouGet": [
       {
-        "title": "Resumen mensual de \"qué cambió\"",
-        "desc": "Una actualización estructurada que cubre nuevos desarrollos del mercado, movimientos de la competencia y cambios regulatorios desde tu último reporte. Escrito para quienes toman decisiones, no volcados de datos."
+        "title": "Una puntuación actualizada",
+        "desc": "La puntuación se recalcula a partir de lo que cambió, con la razón de cada movimiento. Si nada nuevo la cambió, la revisión lo dice."
       },
       {
-        "title": "Monitoreo competitivo y regulatorio",
-        "desc": "Rastreamos el panorama competitivo y el entorno regulatorio definidos en tu engagement original y señalamos cualquier cambio material."
+        "title": "En qué punto está el plan",
+        "desc": "Qué está hecho, en curso, sin empezar o descartado. Qué funcionó y qué no."
       },
       {
-        "title": "Preguntas contra tu base de evidencia",
-        "desc": "Tu investigación original más cada actualización mensual forman una base de evidencia creciente. Haz preguntas y obtén respuestas basadas en tus datos verificados, no en resultados genéricos de IA."
+        "title": "El mercado este trimestre",
+        "desc": "Un nuevo análisis del mercado muestra qué cambió desde el informe o la última revisión, y si ocurrió algo que tu plan pedía vigilar."
       },
       {
-        "title": "Panorama de mercado actualizado sin empezar de nuevo",
-        "desc": "No necesitas encargar un nuevo engagement cada vez que el mercado cambia. Living Intelligence extiende la vida de tu inversión original."
+        "title": "Foco para el próximo trimestre",
+        "desc": "Las prioridades para los próximos 90 días, cada una ligada a tu plan. El asistente del panel puede responder preguntas sobre el informe y las revisiones compartidas allí."
       }
     ],
     "fitLabel": "Para Quién Es",
-    "fitTitle": "Marcas y agencias que necesitan inteligencia continua.",
+    "fitTitle": "Para marcas y agencias con un plan en marcha.",
     "forBrands": {
       "label": "Para Marcas",
       "title": "Los mercados se mueven. Tu investigación también debería.",
-      "desc": "Invertiste en investigación de grado decisional. Living Intelligence asegura que se mantenga actualizada mientras tu mercado, competidores y panorama regulatorio evolucionan.",
+      "desc": "Invertiste en una decisión y un plan. Cada trimestre, Living Intelligence muestra si el plan está funcionando y qué cambió en el mercado.",
       "items": [
-        "Completaste un engagement de Market Research, GoGlobal o Scale",
-        "Tu mercado o panorama competitivo cambia frecuentemente",
+        "Tienes un informe GoGlobal o Scale terminado",
+        "Estás llevando a cabo el plan y quieres saber si funciona",
         "Necesitas informar al liderazgo sobre novedades sin encargar investigación nueva",
-        "Quieres una base de evidencia continua que puedas consultar en cualquier momento"
+        "Quieres saber en qué enfocarte después"
       ]
     },
     "forAgencies": {
       "label": "Para Agencias y Consultores",
       "title": "Convierte proyectos únicos en relaciones continuas.",
-      "desc": "Living Intelligence te da una razón para seguir comprometido después de la entrega. Las actualizaciones mensuales mantienen informados a tus clientes y activa tu relación de asesoría.",
+      "desc": "Living Intelligence te da una razón para seguir presente después de la entrega. Cada trimestre, una revisión con tu marca le muestra a tu cliente qué cambió y qué hacer después.",
       "items": [
         "Quieres ingresos recurrentes de engagements completados",
         "Tus clientes piden actualizaciones pero no quieren encargar un proyecto completo de nuevo",
-        "Necesitas una forma de bajo esfuerzo para mantener las relaciones con clientes activas",
-        "Quieres agregar una capa de monitoreo a tu oferta de asesoría"
+        "Quieres un motivo para reunirte con cada cliente cada trimestre",
+        "Quieres mostrar si el plan que recomendaste está funcionando"
       ]
     },
     "honestyLabel": "Qué Esperar",
     "honestyTitle": "Qué es Living Intelligence y qué no es.",
     "honestyIsTitle": "Qué es",
     "honestyIs": [
-      "Búsquedas de actualización mensuales que encuentran novedades en tu mercado",
-      "Un resumen escrito explicando qué cambió y qué significa",
-      "Monitoreo competitivo y regulatorio continuo vinculado a tu engagement",
-      "Una base de evidencia consultable que crece con cada actualización",
+      "Una revisión de un informe GoGlobal o Scale terminado, una vez por trimestre",
+      "Una puntuación recalculada a partir de lo que cambió, con las razones por escrito",
+      "Una segunda IA que comprueba cada cambio propuesto en la puntuación",
+      "Un nuevo análisis del mercado, ligado a tu informe y a su plan",
       "Una forma de extender la vida de tu inversión en investigación original"
     ],
-    "honestyIsNotTitle": "Qué no es (aún)",
+    "honestyIsNotTitle": "Qué no es",
     "honestyIsNot": [
-      "No re-evalúa automáticamente el análisis original cuando llegan nuevos datos (eso está en nuestra hoja de ruta)",
-      "No revisa reportes anteriores en su lugar -- las actualizaciones son aditivas",
-      "No es un sistema de alertas en tiempo real -- las actualizaciones se entregan mensualmente",
+      "No cambia el informe original. Cada revisión se agrega a su lado",
+      "No es un monitoreo constante ni un sistema de alertas. Hay una revisión por trimestre, y empieza cuando la pides",
+      "No funciona con un Market Research solo, que no tiene una puntuación que revisar",
       "No reemplaza un nuevo engagement cuando la pregunta estratégica cambia fundamentalmente"
     ],
     "ctaTitle": "La investigación no tiene que ser un evento único.",
-    "ctaSub": "Habla con nosotros sobre mantener tu inteligencia actualizada con Living Intelligence."
+    "ctaSub": "Habla con nosotros sobre una revisión trimestral de tu informe."
   },
   "sampleCta": {
     "label": "VÉALO EN ACCIÓN",
@@ -2691,7 +2675,7 @@
         "fit": "Para proyectos de vez en cuando.",
         "items": [
           "Un proyecto: una marca de cliente, hasta dos elementos",
-          "Se paga al abrir el proyecto, nada entre proyectos",
+          "Se factura al terminar el mes, sin compromiso mensual",
           "Elemento adicional: US$490",
           "Todos los productos, con white-label en todo"
         ],
@@ -2706,7 +2690,7 @@
         "items": [
           "2 proyectos al mes, hasta dos elementos cada uno",
           "Proyectos adicionales a US$990 cada uno",
-          "Living Intelligence incluido en 1 proyecto",
+          "Living Intelligence incluido: un año de revisiones trimestrales en 1 proyecto",
           "4 puestos de usuario",
           "Mínimo de tres meses; luego puede cancelar al final de cualquier mes",
           "Opción anual: pague 11 meses, el mes 12 es gratis"
@@ -2778,8 +2762,8 @@
       },
       {
         "name": "Living Intelligence",
-        "price": "US$190 / mes",
-        "desc": "Actualizaciones mensuales sobre un proyecto entregado. Por proyecto, mínimo de tres meses."
+        "price": "US$390 / revisión",
+        "desc": "Una revisión trimestral de un informe GoGlobal o Scale terminado. Un año de cuatro en un proyecto cuesta US$1.190. La Suscripción incluye un año en un proyecto, y sus demás revisiones cuestan US$297,50 cada una."
       },
       {
         "name": "Onboarding personal",
@@ -2818,7 +2802,7 @@
       ],
       [
         "Living Intelligence",
-        "US$1.000 por mes"
+        "US$1.000 por revisión"
       ]
     ],
     "exampleTitle": "Ejemplo práctico · Market Research (Standard) + GoGlobal",
@@ -2864,9 +2848,9 @@
       "Estacional",
       "Igual cada mes"
     ],
-    "liQ": "¿Cuántos proyectos entregados mantendrá con Living Intelligence?",
-    "liSubNone": "opcional · actualizaciones mensuales de un proyecto",
-    "liSub": "proyectos actualizados cada mes · {price} cada uno al mes",
+    "liQ": "¿Cuántos proyectos con GoGlobal o Scale mantendrá con Living Intelligence?",
+    "liSubNone": "opcional · una revisión trimestral del informe terminado",
+    "liSub": "{count, plural, one {proyecto revisado} other {proyectos revisados}} cada trimestre · {price} cada uno al año",
     "optionsQ": "Opciones",
     "annualTitle": "Mostrar el pago anual anticipado",
     "annualDesc": "Pague 11 meses por adelantado, el 12.º es gratis y los proyectos no usados se acumulan durante los 12 meses",
@@ -2908,7 +2892,7 @@
     "perMonthAvg": "{price} / mes en promedio",
     "ourPick": "Recomendado",
     "recPaygHead": "Elija <em>pago por proyecto</em>.",
-    "recPaygBody": "Con {n} proyectos al año, pagar por proyecto cuesta {gap} menos que la siguiente mejor opción, {next}. Solo paga cuando empieza un proyecto con un cliente, y los meses tranquilos no cuestan nada.",
+    "recPaygBody": "Con {n} proyectos al año, pagar por proyecto cuesta {gap} menos que la siguiente mejor opción, {next}. Solo paga por los proyectos que abre, y los meses tranquilos no cuestan nada.",
     "recCloseBody": "{best} le ahorraría {save} al año, menos del 8% del total. Es demasiado poco para comprometerse con un plan: el pago por proyecto le deja bajar el ritmo sin pagar proyectos que no realiza. Revíselo cuando su volumen esté más claro.",
     "recSubHead": "Elija <em>la Suscripción</em>.",
     "recSubAHead": "Elija <em>la Suscripción con pago anual</em>.",

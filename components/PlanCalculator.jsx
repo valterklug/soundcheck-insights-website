@@ -4,7 +4,9 @@ import { useState } from 'react'
 import { useTranslations } from 'next-intl'
 
 // Standard prices only: partner discounts live in contracts, never on the public site.
-const P = { payg: 1190, subIntro: 990, subRegular: 1490, subExtra: 990, li: 190 }
+// liYear: a year of Living Intelligence, four quarterly reviews of one project. The Subscription
+// includes it on one project; its other reviews are $297.50 each, the same $1,190 a year.
+const P = { payg: 1190, subIntro: 990, subRegular: 1490, subExtra: 990, liYear: 1190 }
 
 // Spread N projects over k active months, evenly spaced across the year.
 function distribute(N, evenness) {
@@ -21,7 +23,7 @@ function distribute(N, evenness) {
 
 function compute({ N, ev, liN, annual, regular }) {
   const months = distribute(N, ev)
-  const liYear = (n) => n * P.li * 12
+  const liYear = (n) => n * P.liYear
   const fee = regular ? P.subRegular : P.subIntro
   const opts = [{ id: 'payg', cost: N * P.payg + liYear(liN), extras: 0, unused: 0, upfront: false }]
   let ce = 0, cu = 0
@@ -134,7 +136,7 @@ export default function PlanCalculator() {
           </div>
           <div className="pc-field">
             <label className="pc-q" htmlFor="pc-li">{t('liQ')}</label>
-            <div className="pc-val"><b>{liN}</b><span>{liN ? t('liSub', { price: fmt(P.li) }) : t('liSubNone')}</span></div>
+            <div className="pc-val"><b>{liN}</b><span>{liN ? t('liSub', { count: liN, price: fmt(P.liYear) }) : t('liSubNone')}</span></div>
             <input type="range" id="pc-li" min="0" max="6" step="1" value={liN} onChange={(e) => setLiN(+e.target.value)} style={{ '--p': pct(liN, 0, 6) }} />
             <div className="pc-scale"><span>0</span><span>2</span><span>4</span><span>6</span></div>
           </div>
